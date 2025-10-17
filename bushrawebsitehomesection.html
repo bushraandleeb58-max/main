@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <title>Bushra'S Foodie World</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, sans-serif;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+      background: #fff8f0;
+    }
+
+    /* Navbar */
+    nav {
+      background: #8B0000;
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      justify-content: center;
+    }
+
+    nav ul li {
+      margin: 0 15px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      padding: 15px;
+      display: block;
+    }
+
+    nav ul li a:hover {
+      background: #A52A2A;
+      border-radius: 5px;
+    }
+
+    /* Hero Section */
+    #home {
+      background: url('https://images.unsplash.com/photo-1604908177522-0404d8d580ae?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover;
+      height: 90vh;
+      color: white;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    #home h1 {
+      font-size: 3rem;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 10px 20px;
+      border-radius: 10px;
+    }
+
+    #home p {
+      background: rgba(0, 0, 0, 0.5);
+      padding: 8px 15px;
+      margin-top: 10px;
+      border-radius: 8px;
+    }
+
+    .btn {
+      margin-top: 20px;
+      background: #FFD700;
+      color: #8B0000;
+      padding: 10px 20px;
+      text-decoration: none;
+      font-weight: bold;
+      border-radius: 5px;
+      display: inline-block;
+    }
+
+    .btn:hover {
+      background: #FFA500;
+    }
+
+    /* Menu Section */
+    #menu {
+      padding: 50px 20px;
+      text-align: center;
+      background: #fff8f0;
+    }
+
+    #menu h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+      color: #8B0000;
+    }
+
+    .menu-container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+    }
+
+    .menu-item {
+      background: white;
+      width: 250px;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+    }
+
+    .menu-item img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+    }
+
+    .menu-item h3 {
+      margin: 10px 0;
+      color: #8B0000;
+    }
+
+    .menu-item p {
+      margin-bottom: 10px;
+    }
+
+    /* About Section */
+    #about {
+      padding: 50px 20px;
+      background: #f4f4f4;
+      text-align: center;
+    }
+
+    #about h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+      color: #8B0000;
+    }
+
+    #about p {
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+    }
+
+    /* Contact Section */
+    #contact {
+      padding: 50px 20px;
+      background: #fff8f0;
+      text-align: center;
+    }
+
+    #contact h2 {
+      font-size: 2rem;
+      color: #8B0000;
+      margin-bottom: 15px;
+    }
+
+    form {
+      max-width: 400px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+    }
+
+    form input,
+    form textarea {
+      margin-bottom: 10px;
+      padding: 10px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    form button {
+      background: #8B0000;
+      color: white;
+      border: none;
+      padding: 10px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    form button:hover {
+      background: #A52A2A;
+    }
+
+    /* Footer */
+    footer {
+      background: #8B0000;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home">
+    <h1>🍢 Bushra'S Foodie World</h1>
+    <p>Authentic Taste | Fresh Ingredients | Fast Service</p>
+    <a href="#menu" class="btn">View Menu</a>
+  </section>
+
+  <!-- Menu Section -->
+  <section id="menu">
+    <h2>Our Menu</h2>
+    <div class="menu-container">
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1598136490949-4d8f0d420f23?auto=format&fit=crop&w=400&q=80"
+          alt="Seekh Kabab">
+        <h3>Seekh Kabab</h3>
+        <p>Rs. 250</p>
+      </div>
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1604908554042-89f5f3c5dbf3?auto=format&fit=crop&w=400&q=80"
+          alt="Chicken Tikka">
+        <h3>Chicken Tikka</h3>
+        <p>Rs. 300</p>
+      </div>
+      <div class="menu-item">
+        <img src="https://images.unsplash.com/photo-1603030519634-cb1cc9d168c1?auto=format&fit=crop&w=400&q=80"
+          alt="Paratha Roll">
+        <h3>Paratha Roll</h3>
+        <p>Rs. 180</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Us</h2>
+    <p>
+      Bushra'S Foodie World is known for its authentic flavors, fresh ingredients, and quick service.
+      We’ve been serving mouthwatering kababs, tikkas, and rolls for years — making every bite unforgettable.
+    </p>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="submitForm(event)">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Bushra'S Foodie World | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    function submitForm(e) {
+      e.preventDefault();
+      alert("Thank you for contacting Bushra'S Foodie World!");
+    }
+  </script>
+</body>
+
+</html>

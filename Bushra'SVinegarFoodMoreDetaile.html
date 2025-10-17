@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vinegar Food — Natural, Homemade Taste</title>
+    <style>
+        :root {
+            --primary: #b33b2a;
+            --secondary: #fff;
+            --bg: #fdf8f5;
+            --muted: #666;
+            --card-bg: #fff;
+            --shadow: rgba(0, 0, 0, 0.1);
+            --font-sans: 'Segoe UI', Tahoma, sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-sans);
+            background: var(--bg);
+            color: #222;
+        }
+
+        .wrap {
+            max-width: 1200px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            background: var(--bg);
+            padding: 15px 0;
+            z-index: 100;
+        }
+
+        header .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        header .logo {
+            width: 50px;
+            height: 50px;
+            background: var(--primary);
+            border-radius: 10px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: #fff;
+            font-weight: 700;
+        }
+
+        header nav a {
+            margin-left: 15px;
+            text-decoration: none;
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        header nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            margin-top: 20px;
+        }
+
+        section {
+            padding: 50px 0;
+        }
+
+        #hero {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 20px;
+            justify-content: space-between;
+            background: var(--secondary);
+            border-radius: 12px;
+            padding: 40px;
+            box-shadow: 0 4px 12px var(--shadow);
+        }
+
+        #hero img {
+            max-width: 300px;
+            border-radius: 12px;
+        }
+
+        #hero .left h1 {
+            font-size: 2.2rem;
+            margin-bottom: 15px;
+            color: var(--primary);
+        }
+
+        #hero .left p {
+            color: var(--muted);
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 20px;
+            background: var(--primary);
+            color: #fff;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #922a20;
+        }
+
+        h2 {
+            color: var(--primary);
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .card-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 6px 20px var(--shadow);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px var(--shadow);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: var(--primary);
+        }
+
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 350px;
+            gap: 30px;
+        }
+
+        form label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: 600;
+        }
+
+        form input,
+        form textarea,
+        form select {
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #e6e6e6;
+            margin-bottom: 12px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            color: var(--muted);
+        }
+
+        @media(max-width:900px) {
+            #hero {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .contact-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <header>
+            <div class="brand">
+                <div class="logo">VF</div>
+                <div>
+                    <h1>Vinegar Food</h1>
+                    <small style="color:var(--muted)">Natural, Homemade Taste</small>
+                </div>
+            </div>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </header>
+
+        <main>
+            <!-- Hero -->
+            <section id="hero">
+                <div class="left">
+                    <h1>Traditional Flavor, Modern Approach</h1>
+                    <p>We craft hand-made vinegar products, pickles, and specialty sauces — healthy, delicious, and
+                        homemade style.</p>
+                    <a class="btn" href="#services">Our Services</a>
+                </div>
+                <div class="right">
+                    <img src="73fab01998710c930c3b14538a25379f.jpg" alt="Vinegar Food">
+                </div>
+            </section>
+
+            <!-- About -->
+            <section id="about">
+                <h2>About Us</h2>
+                <div class="card-container">
+                    <div class="card">
+                        <h3>Our Mission</h3>
+                        <p>Deliver natural, delicious, and homemade-tasting vinegar products and condiments to your
+                            table with high quality and care.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Our Values</h3>
+                        <p>We focus on small-batch production, natural ingredients, and zero-compromise hygiene to
+                            ensure consistent taste and freshness.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Services -->
+            <section id="services">
+                <h2>Services</h2>
+                <div class="card-container">
+                    <div class="card">
+                        <h3>Products Store</h3>
+                        <p>Handmade vinegars, pickles, chutneys, and sauces — small batch and low preservatives.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Catering & Events</h3>
+                        <p>Customized platters, dips, and sauces for weddings, corporate events, and parties.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Custom Orders</h3>
+                        <p>Recipes tailored to your taste and packaging requirements.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Workshops</h3>
+                        <p>Short classes on pickling, preserving, and vinegar-based cooking.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact -->
+            <section id="contact">
+                <h2>Contact Us</h2>
+                <div class="contact-grid">
+                    <div>
+                        <p><strong>Phone:</strong> +92-300-XXX-XXXX</p>
+                        <p><strong>Email:</strong> info@vinegarfood.pk</p>
+                        <p><strong>Address:</strong> Shop #5, Food Street, Karachi, Pakistan</p>
+                        <p style="color:var(--muted)">Social Media: @vinegarfood</p>
+                        <hr style="margin:12px 0">
+                        <p>Fill the form below for any inquiry or custom order — we’ll respond promptly.</p>
+                    </div>
+                    <div>
+                        <form onsubmit="event.preventDefault(); alert('Form submitted — thank you!');">
+                            <label for="name">Name</label>
+                            <input id="name" placeholder="Enter your name" required>
+                            <label for="email">Email</label>
+                            <input id="email" type="email" placeholder="example@domain.com" required>
+                            <label for="service">Select Service</label>
+                            <select id="service">
+                                <option>Products Store</option>
+                                <option>Catering</option>
+                                <option>Custom Order</option>
+                                <option>Workshop</option>
+                            </select>
+                            <label for="message">Message</label>
+                            <textarea id="message" rows="4" placeholder="Enter your message"></textarea>
+                            <button class="btn" type="submit">Send</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            © <span id="year"></span> Vinegar Food — Every flavor natural.
+        </footer>
+    </div>
+    <script>
+        document.getElementById('year').innerText = new Date().getFullYear();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,426 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Bushra — Front-End Designer</title>
+    <meta name="description" content="Bushra — Front-End Designer. I create modern, responsive landing pages and UI." />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Poppins:wght@600&display=swap"
+        rel="stylesheet">
+    <style>
+        :root {
+            --bg: #f6f8fb;
+            --card: #ffffff;
+            --muted: #6b7280;
+            --accent: #2563eb;
+            --accent-2: #06b6d4;
+            --radius: 12px;
+            --container: 1100px;
+            --gap: 1rem;
+            --ff-sans: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial;
+            --ff-display: 'Poppins', 'Inter', sans-serif;
+        }
+
+        * {
+            box-sizing: border-box
+        }
+
+        html,
+        body {
+            height: 100%
+        }
+
+        body {
+            margin: 0;
+            font-family: var(--ff-sans);
+            color: #0f172a;
+            background: linear-gradient(180deg, #ffffff, #f3f6fb);
+            -webkit-font-smoothing: antialiased;
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: var(--container);
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+
+        /* Header */
+        .site-header {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(6px);
+            border-bottom: 1px solid #eef2ff;
+        }
+
+        .header-inner {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 0.75rem 0;
+        }
+
+        .brand {
+            font-weight: 700;
+            color: var(--accent);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem
+        }
+
+        .nav {
+            display: flex;
+            gap: 1rem;
+            list-style: none;
+            margin: 0;
+            padding: 0
+        }
+
+        .nav a {
+            text-decoration: none;
+            color: var(--muted);
+            font-weight: 600
+        }
+
+        .nav-toggle {
+            display: none
+        }
+
+        /* Hero */
+        .hero {
+            padding: 4.5rem 0
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 420px;
+            gap: 2rem;
+            align-items: center
+        }
+
+        .hero h1 {
+            font-family: var(--ff-display);
+            font-size: 2rem;
+            margin: 0;
+            color: #0b1724
+        }
+
+        .accent-text {
+            color: var(--accent)
+        }
+
+        .lead {
+            color: var(--muted);
+            margin-top: 0.6rem
+        }
+
+        .cta {
+            margin-top: 1rem;
+            display: flex;
+            gap: 0.6rem
+        }
+
+        .btn {
+            padding: 0.6rem 1rem;
+            border-radius: 10px;
+            font-weight: 700;
+            text-decoration: none
+        }
+
+        .btn-primary {
+            background: linear-gradient(90deg, var(--accent), var(--accent-2));
+            color: #fff;
+            border: none
+        }
+
+        .btn-ghost {
+            background: transparent;
+            border: 1px solid rgba(15, 23, 42, 0.06);
+            color: var(--muted)
+        }
+
+        /* Cards & Grid */
+        .grid {
+            display: grid;
+            gap: var(--gap)
+        }
+
+        .grid-3 {
+            grid-template-columns: repeat(3, 1fr)
+        }
+
+        .card {
+            background: var(--card);
+            border-radius: var(--radius);
+            padding: 1.1rem;
+            box-shadow: 0 6px 18px rgba(12, 34, 64, 0.04);
+            border: 1px solid #f0f4ff
+        }
+
+        .project-thumb {
+            height: 160px;
+            background: linear-gradient(135deg, #e6eefc, #eef8fb);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--muted);
+            font-weight: 600
+        }
+
+        /* Sections spacing */
+        section {
+            padding: 3rem 0
+        }
+
+        h2 {
+            margin-top: 0;
+            color: #0b1724
+        }
+
+        /* Portfolio */
+        .proj-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 1rem
+        }
+
+        .proj-card {
+            display: flex;
+            flex-direction: column;
+            gap: 0.75rem
+        }
+
+        /* About */
+        .skills {
+            display: flex;
+            gap: 0.5rem;
+            flex-wrap: wrap
+        }
+
+        .skill-pill {
+            background: #f1f7ff;
+            color: var(--accent);
+            padding: 0.4rem 0.6rem;
+            border-radius: 999px;
+            font-weight: 600;
+            font-size: 0.9rem;
+            border: 1px solid rgba(37, 99, 235, 0.08)
+        }
+
+        /* Contact */
+        .contact-form {
+            display: grid;
+            gap: 0.6rem;
+            max-width: 640px
+        }
+
+        .contact-form input,
+        .contact-form textarea {
+            padding: 0.6rem;
+            border-radius: 8px;
+            border: 1px solid #e6eefc;
+            font-size: 1rem
+        }
+
+        /* Footer */
+        footer {
+            padding: 2rem 0;
+            text-align: center;
+            color: var(--muted);
+            border-top: 1px solid #eef2ff
+        }
+
+        /* Responsive */
+        @media(max-width:900px) {
+            .hero-grid {
+                grid-template-columns: 1fr
+            }
+
+            .grid-3 {
+                grid-template-columns: repeat(2, 1fr)
+            }
+
+            .proj-grid {
+                grid-template-columns: repeat(2, 1fr)
+            }
+        }
+
+        @media(max-width:600px) {
+            .proj-grid {
+                grid-template-columns: 1fr
+            }
+
+            .nav {
+                display: none
+            }
+
+            .nav-toggle {
+                display: inline-block
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#">Bushra <span
+                    style="font-weight:600;color:var(--muted);font-size:0.85rem;margin-left:6px">— Front-End
+                    Designer</span></a>
+            <nav>
+                <ul class="nav">
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="nav-toggle" aria-controls="nav" aria-expanded="false">Menu</button>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section id="hero" class="hero">
+        <div class="container hero-grid">
+            <div>
+                <h1>Hi, I’m <span class="accent-text">Bushra</span> — I build clean, responsive front-end interfaces.
+                </h1>
+                <p class="lead">I convert designs into production-ready HTML/CSS/JS with attention to details,
+                    performance, and cross-device compatibility.</p>
+                <div class="cta">
+                    <a class="btn btn-primary" href="#contact">Hire Me</a>
+                    <a class="btn btn-ghost" href="#portfolio">View Work</a>
+                </div>
+            </div>
+            <div class="card">
+                <div style="display:flex;flex-direction:column;gap:0.6rem">
+                    <div style="font-weight:700">Contact</div>
+                    <div style="color:var(--muted)">Email: <strong style="color:#0b1724">bushra@example.com</strong>
+                    </div>
+                    <div style="color:var(--muted)">Location: Karachi, Pakistan</div>
+                    <div style="margin-top:0.6rem"><small style="color:var(--muted)">Available: Within 7 days for this
+                            project</small></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section id="portfolio">
+        <div class="container">
+            <h2>Portfolio</h2>
+            <p style="color:var(--muted)">Selected front-end projects — built and delivered by me.</p>
+
+            <div class="proj-grid" style="margin-top:1rem">
+                <!-- Project 1 -->
+                <div class="proj-card card">
+                    <div class="project-thumb">Landing Page — Pixel-perfect (Figma → HTML)</div>
+                    <h3 style="margin:0">Modern Landing Page</h3>
+                    <p style="color:var(--muted);margin:0.25rem 0 0">Converted a Figma design into a responsive,
+                        accessible landing page with performance optimizations and form integration.</p>
+                    <a href="#" style="margin-top:0.6rem;color:var(--accent);font-weight:700;text-decoration:none">Live
+                        demo</a>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="proj-card card">
+                    <div class="project-thumb">Portfolio Site — React (UI)</div>
+                    <h3 style="margin:0">Portfolio Showcase</h3>
+                    <p style="color:var(--muted);margin:0.25rem 0 0">A responsive portfolio SPA built with modern CSS,
+                        attention to layout, and smooth interactions.</p>
+                    <a href="#" style="margin-top:0.6rem;color:var(--accent);font-weight:700;text-decoration:none">Live
+                        demo</a>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="proj-card card">
+                    <div class="project-thumb">Product Page — E-commerce UI</div>
+                    <h3 style="margin:0">Product / E-commerce Page</h3>
+                    <p style="color:var(--muted);margin:0.25rem 0 0">Responsive product page with quick add-to-cart UI,
+                        mobile-first design and optimized images.</p>
+                    <a href="#" style="margin-top:0.6rem;color:var(--accent);font-weight:700;text-decoration:none">Live
+                        demo</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about">
+        <div class="container">
+            <h2>About</h2>
+            <p style="color:var(--muted)">I’m a front-end designer & developer who focuses on converting designs into
+                clean, maintainable, and high-performance front-end code. I work with HTML, CSS, JavaScript, and modern
+                frameworks when needed.</p>
+            <div style="margin-top:1rem" class="skills">
+                <span class="skill-pill">HTML</span>
+                <span class="skill-pill">CSS / SCSS</span>
+                <span class="skill-pill">JavaScript</span>
+                <span class="skill-pill">Responsive Design</span>
+                <span class="skill-pill">Figma → Code</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services (short) -->
+    <section id="services">
+        <div class="container">
+            <h2>Services</h2>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1rem">
+                <div class="card"><strong>Landing Pages</strong>
+                    <p style="color:var(--muted)">Pixel-perfect, responsive</p>
+                </div>
+                <div class="card"><strong>PSD / Figma → Code</strong>
+                    <p style="color:var(--muted)">Fast, accurate conversions</p>
+                </div>
+                <div class="card"><strong>Performance</strong>
+                    <p style="color:var(--muted)">Optimized images and code</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+        <div class="container">
+            <h2>Contact</h2>
+            <p style="color:var(--muted)">Send your design or brief and I’ll reply with a plan and timeline.</p>
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you — I will reply shortly.');">
+                <input type="text" placeholder="Your name" required>
+                <input type="email" placeholder="Your email" required>
+                <textarea rows="5" placeholder="Brief project description" required></textarea>
+                <div style="display:flex;gap:0.6rem;margin-top:0.5rem">
+                    <button class="btn btn-primary" type="submit">Send Message</button>
+                    <a class="btn btn-ghost" href="mailto:bushra@example.com">Email</a>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p style="margin:0;color:var(--muted)">&copy; <span id="year"></span> Bushra — Front-End Designer</p>
+        </div>
+    </footer>
+
+    <script>
+        (function () {
+            document.getElementById('year').textContent = new Date().getFullYear();
+            // Smooth scrolling for same-page links (fallback)
+            document.querySelectorAll('a[href^="#"]').forEach(a => {
+                a.addEventListener('click', function (e) {
+                    const t = document.querySelector(this.getAttribute('href'));
+                    if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+                });
+            });
+        })();
+    </script>
+</body>
+
+</html>
